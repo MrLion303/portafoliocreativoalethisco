@@ -29,10 +29,19 @@ button { font: inherit; }
 .section-pad { padding-left: max(6vw, calc((100vw - var(--content)) / 2)); padding-right: max(6vw, calc((100vw - var(--content)) / 2)); }
 
 .site-header { height: 78px; padding: 0 max(6vw, calc((100vw - var(--content)) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 30px; position: sticky; z-index: 50; top: 0; background: rgba(247, 243, 235, .91); border-bottom: 1px solid rgba(71, 75, 62, .11); backdrop-filter: blur(16px); }
-.brand { display: inline-flex; gap: 10px; align-items: center; flex: 0 0 auto; }
+.brand { display: inline-flex; align-items: center; flex: 0 0 auto; }
+.brand-logo { display: block; object-fit: contain; mix-blend-mode: multiply; }
+.brand-logo-header { width: 70px; height: 70px; }
+.brand-logo-footer { width: 64px; height: 64px; }
 .brand-mark { width: 34px; height: 34px; color: var(--sage); display: inline-flex; }
 .brand-mark svg { width: 100%; height: 100%; }
 .brand-name { font-size: 12px; letter-spacing: .22em; font-weight: 700; }
+
+.brand-logo-feature { display: flex; align-items: center; justify-content: center; gap: 34px; margin-top: 42px; padding: 23px 30px; background: var(--paper-pink); }
+.brand-logo-feature img { width: 168px; height: 168px; object-fit: contain; mix-blend-mode: multiply; }
+.brand-logo-feature h3 { margin: 7px 0 4px; color: var(--sage-dark); font: 500 28px/1.2 var(--serif); }
+.brand-logo-feature p { max-width: 390px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.closing-logo { display: block; width: 118px; height: 118px; object-fit: contain; margin: 0 auto 15px; mix-blend-mode: multiply; }
 .site-nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 38px); margin-left: auto; }
 .site-nav a, .header-cta { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #5c5d52; transition: color .2s ease; }
 .site-nav a:hover, .site-nav a.active { color: var(--rose-dark); }
@@ -242,6 +251,7 @@ button { font: inherit; }
   .site-header { height: 68px; padding: 0 22px; }
   .brand-mark { width: 30px; height: 30px; }
   .brand-name { font-size: 11px; }
+  .brand-logo-header { width: 64px; height: 64px; }
   .menu-toggle { display: flex; flex-direction: column; justify-content: center; gap: 6px; width: 42px; height: 42px; margin-left: auto; border: 1px solid var(--line); border-radius: 50%; background: transparent; cursor: pointer; }
   .menu-toggle span { width: 15px; height: 1px; margin: 0 auto; background: var(--sage-dark); transition: transform .2s ease; }
   .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
@@ -267,6 +277,10 @@ button { font: inherit; }
   .section { padding-top: 84px; padding-bottom: 84px; }
   .section-heading h2 { font-size: clamp(45px, 12vw, 64px); }
   .brand-story, .identity-grid { grid-template-columns: 1fr; gap: 38px; margin-top: 42px; }
+  .brand-logo-feature { flex-direction: column; gap: 13px; text-align: center; padding: 22px 18px; margin-top: 30px; }
+  .brand-logo-feature img { width: 148px; height: 148px; }
+  .brand-logo-feature h3 { font-size: 25px; }
+  .closing-logo { width: 108px; height: 108px; }
   .brand-story-main .large-copy { font-size: 29px; }
   .product-statement { min-height: 220px; margin-top: 63px; padding: 50px 15px 40px; }
   .statement-flower { right: -15%; top: -45px; font-size: 200px; }

@@ -6,6 +6,7 @@ Sitio web estático para presentar la campaña publicitaria conceptual de HIBELI
 
 - Identidad y concepto de marca.
 - Eslogan: «Belleza y suavidad».
+- Logotipo oficial de ALTHISCO en `imagenes/logo_de_la_marca.png`.
 - Cartel publicitario e imagen complementaria originales, conservados en \`/imagenes\`.
 - Guion comercial de cinco escenas y dirección de producción.
 - Materiales que pueden involucrar derechos de autor y derechos conexos.
@@ -29,7 +30,7 @@ No se utiliza un framework ni un proceso de compilación. Es una página estáti
 4. Pulsa **Save** y espera a que termine el despliegue.
 5. GitHub mostrará la dirección pública en esa misma sección.
 
-**Importante:** este repositorio está configurado como privado. GitHub Pages está disponible para repositorios privados con planes GitHub Pro, Team o Enterprise; en GitHub Free, el repositorio debe ser público para publicar con Pages. No se cambió la visibilidad del repositorio al preparar el sitio. Consulta [la documentación de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages).
+El repositorio está configurado como público. Para publicar o revisar el despliegue, abre **Settings → Pages**, selecciona la rama `main` y la carpeta `/(root)`. Consulta [la documentación de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages).
 
 ## Nota sobre el contenido
 
