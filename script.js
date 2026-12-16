@@ -10,12 +10,28 @@
       navigation.classList.toggle("open", !isOpen);
     });
 
+    const closeMenu = () => {
+      navigation.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Abrir menú");
+    };
+
     navigation.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        navigation.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
-        menuButton.setAttribute("aria-label", "Abrir menú");
-      });
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("pointerdown", (event) => {
+      const isMobile = window.matchMedia("(max-width: 680px)").matches;
+      const clickedOutside = !navigation.contains(event.target) && !menuButton.contains(event.target);
+      if (isMobile && navigation.classList.contains("open") && clickedOutside) closeMenu();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", () => {
+      if (!window.matchMedia("(max-width: 680px)").matches) closeMenu();
     });
   }
 
